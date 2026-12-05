@@ -2,7 +2,7 @@ import heapq
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [[int(el) for el in line.rstrip()] for line in f]
     return lines
 

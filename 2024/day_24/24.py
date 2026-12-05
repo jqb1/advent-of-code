@@ -23,7 +23,7 @@ def solve():
 
     for x in range(2097100, 2097300):
         for y in range(1, 10000):
-            # this helped me find the wrong bits by hand and looking into the input to reverse engineer what's wrong
+            # this helped me find the wrong bits by hand and looking into the input.txt to reverse engineer what's wrong
             # I'll update it later to detect it automatically
             x_wires = num_to_bin_wires("x", x)
             y_wires = num_to_bin_wires("y", y)

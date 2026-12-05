@@ -2,7 +2,7 @@ import re
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [line.rstrip() for line in f]
     return lines
 

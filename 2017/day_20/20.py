@@ -4,7 +4,7 @@ from utils import ints, vadd
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [line.rstrip().split(", ") for line in f]
     return lines
 

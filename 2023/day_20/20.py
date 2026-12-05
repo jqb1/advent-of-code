@@ -3,7 +3,7 @@ from collections import deque
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [line.rstrip() for line in f]
     return lines
 
@@ -14,7 +14,7 @@ def solve():
     conjunctions = {}
     broadcaster = []
 
-    # hardcoded from input
+    # hardcoded from input.txt
     # "zh" node is the last one before ending node "rx"
     zh_pointers = {"jt", "kb", "ks", "sx"}
     cycle_counters = {k: 0 for k in zh_pointers}

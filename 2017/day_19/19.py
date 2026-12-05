@@ -1,5 +1,5 @@
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [list(line)[:-1] for line in f]
     return lines
 

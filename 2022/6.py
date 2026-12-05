@@ -1,4 +1,4 @@
-with open("./input.txt") as f:
+with open("./input.txt.txt") as f:
     moves = [line.rstrip() for line in f]
 
 print(moves)

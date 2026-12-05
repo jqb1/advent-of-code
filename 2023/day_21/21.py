@@ -2,7 +2,7 @@ from collections import deque, namedtuple
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [[field for field in line.rstrip()] for line in f]
     return lines
 

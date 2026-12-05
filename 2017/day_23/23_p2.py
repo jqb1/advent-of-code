@@ -1,7 +1,7 @@
 #  of 23_translated asm translation
 
 # asm program counts non-prime numbers between b and c step 17
-# asm input https://adventofcode.com/2017/day/23/input
+# asm input.txt https://adventofcode.com/2017/day/23/input
 
 
 def solve():

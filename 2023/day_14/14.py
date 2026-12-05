@@ -2,7 +2,7 @@ from functools import cache
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [[l for l in line.rstrip()] for line in f]
     return lines
 

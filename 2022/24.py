@@ -3,7 +3,7 @@ from functools import lru_cache
 
 
 def read_input():
-    with open("./input.txt") as f:
+    with open("./input.txt.txt") as f:
         lines = [list(line.rstrip()) for line in f]
     return lines
 
