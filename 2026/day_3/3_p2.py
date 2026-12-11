@@ -7,7 +7,6 @@ def part_1(lines):
                 squares += check_square(map_matr, r, k)
     print(squares)
 
-
 def check_square(map_matr, r, k):
     square_num = 0
     map_size = len(map_matr)
@@ -24,7 +23,6 @@ def check_square(map_matr, r, k):
                     and left[0] < map_size and left[1] >= 0 and map_matr[left[0]][left[1]] == "#"
             ):
                 square_num += 1
-                print(f"found u{(r, k)} r{right} d{down} l{left}")
     for i in range(k + 1, map_size):
         if map_matr[r][i] == "#":
             side_l = i - k
